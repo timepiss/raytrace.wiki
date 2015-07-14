@@ -1,0 +1,1 @@
+(c) Please contact the administrator before copying any of this content.
